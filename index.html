@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Önder Ofset | Kütükten kutuya</title>
+<meta name="description" content="Bursa’da 1993’ten beri kutu, ambalaj, etiket ve katalog basıyoruz. Bir kütüğün kesilip kağıda, kağıdın basılıp kutuya dönüşünü kaydırarak izleyin.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e4022c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Önder Ofset">
+<meta property="og:title" content="Kütükten kutuya">
+<meta property="og:description" content="Kütük kesilir, kağıt olur, basılır, kutuya döner. Önder Ofset, Bursa, 1993’ten beri.">
+<meta property="og:url" content="https://denizresitoglu855-debug.github.io/onder-ofset-animated/">
+<meta property="og:image" content="https://denizresitoglu855-debug.github.io/onder-ofset-animated/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="gorsel/amblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading">
+
+<a class="skip" href="#koleksiyon">İşlere geç</a>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div class="loader" aria-hidden="true">
+  <svg class="loader-form" viewBox="0 0 512 512"><g class="loader-rings"></g><g class="loader-mark"></g></svg>
+  <p class="loader-temp"><span>1993</span></p>
+</div>
+
+<svg class="pour" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+  <path fill="#ffe500"></path><path fill="#e5007d"></path><path fill="#00a3e0"></path><path fill="#111216"></path>
+</svg>
+
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs id="defs"></defs></svg>
+
+<header class="nav">
+  <a class="logo" href="#giris" data-magnetic aria-label="Önder Ofset, başa dön"></a>
+  <div class="temp glass" data-glass="22" title="Malzemenin bu bölümdeki nemi">
+    <i aria-hidden="true"></i>nem %<span class="temp-n">50</span>
+  </div>
+  <nav aria-label="Ana menü">
+    <a href="#yonga" data-magnetic>Süreç</a>
+    <a href="#koleksiyon" data-magnetic>İşler</a>
+    <a href="#son" data-magnetic>İletişim</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section id="giris" class="track hero" style="--h:330">
+    <div class="stage">
+      <h1 class="word-fallback">Önder</h1>
+      <p class="hero-text">Kütükten kutuya. Bu gövdede <b class="yil">33</b> halka var, her biri Bursa’da baskıyla geçen bir yıl.</p>
+      <button class="blow glass" data-glass="66" data-magnetic type="button" aria-describedby="blow-hint">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56"/><circle class="blow-ring" cx="60" cy="60" r="56"/></svg>
+        <span>Basılı tut, kes</span>
+      </button>
+      <span id="blow-hint" class="sr">Düğmeyi basılı tuttukça testere kütüğe iner. Sonuna kadar tutarsan kütük ikiye ayrılır.</span>
+    </div>
+  </section>
+
+  <section id="yonga" class="track sand" style="--h:380">
+    <div class="stage">
+      <div class="sand-copy">
+        <h2 class="split">Her kağıt önce ağaçtı</h2>
+        <p class="split-p">Kütük önce yongaya, yonga life ayrılır. Bir çam lifi üç milimetre kadardır ve saç telinden incedir.</p>
+      </div>
+      <figure class="batch">
+        <div class="batch-grid" role="img" aria-label="Çam odununda yaklaşık yüzde 40 selüloz, 28 hemiselüloz, 28 lignin, 4 reçine ve mineral"></div>
+        <figcaption>
+          <span><b>S</b> selüloz, 40</span><span><b>H</b> hemiselüloz, 28</span><span><b>L</b> lignin, 28</span><span><b>+</b> reçine ve mineral, 4</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hamur" class="track fire" style="--h:380">
+    <div class="stage">
+      <h2 class="kinetic" aria-label="Piştikçe çözülür">
+        <span class="kin" aria-hidden="true">Piştikçe</span>
+        <span class="kin" aria-hidden="true">çözülür</span>
+      </h2>
+      <p class="fire-copy">170 derecede lignin çözülür, lifler serbest kalır. Kağıt makinesine giren hamurun yüzde 99’u sudur.</p>
+    </div>
+  </section>
+
+  <section id="tabaka" class="track breath" style="--h:320">
+    <div class="stage">
+      <h2 class="blur-words">Sonra su çekilir. Lifler kurudukça birbirine tutunur ve geriye tek bir şey kalır: bembeyaz, boş bir tabaka.</h2>
+    </div>
+  </section>
+
+  <section id="kalip" class="track mold" style="--h:820">
+    <span id="baski" class="anchor"></span>
+    <div class="stage">
+      <svg class="draft" aria-hidden="true">
+        <g class="draft-nets"><path class="net-cut"/><path class="net-fold"/></g>
+        <path class="draft-out"/>
+        <path class="draft-h"/><path class="draft-w"/>
+        <text class="draft-ht"></text><text class="draft-wt"></text>
+      </svg>
+      <div class="mold-copy">
+        <h2 class="sr">Kalıp defteri</h2>
+        <article><h3>Tabaka</h3><p>Her iş boş bir kağıtla başlar. Ofset makinemizin tabakası 60 × 78 santim.</p></article>
+        <article><h3>Montaj</h3><p>Kutular tabakaya sırt sırta dizilir. Ne kadar sıkı yerleşirse o kadar az kağıt ziyan olur.</p></article>
+        <article><h3>Kalıp</h3><p>Dört renk, dört ayrı kalıp. Kodak CTP her noktayı termal lazerle kalıba işler.</p></article>
+      </div>
+      <div class="window">
+        <canvas id="view" aria-hidden="true"></canvas>
+        <div class="window-copy">
+          <h2 class="window-title">Ağaç, kağıtta yeniden orman olur</h2>
+          <p>Siyah, camgöbeği, macenta, sarı. Lupu gezdirin: yakından bakınca yalnızca dört renk nokta var.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="katlama" class="track cool" style="--h:300">
+    <div class="stage">
+      <div class="panel glass" data-glass="26">
+        <h2 class="split">Kesilir, katlanır, kutu olur</h2>
+        <p>Bıçak tabakayı açınım çizgisinden keser, pilyaj kırım yerlerini ezer. Düz karton birkaç harekette ayağa kalkar.</p>
+        <div class="curve">
+          <svg role="img" aria-label="Kutu açınımı: düz çizgiler bıçak, kesik çizgiler pilyaj">
+            <path class="curve-ghost"/><path class="curve-fold"/><path class="curve-line"/>
+            <circle class="curve-dot" r="8"/>
+          </svg>
+          <div class="curve-x"><span class="k-kes">bıçak</span><span class="k-kir">pilyaj</span></div>
+          <p class="curve-now"><span>kesim</span><b>%<i class="curve-h">0</i></b><span>kırım</span><b><i class="curve-t">0</i>°</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="light">
+    <svg class="edge edge-top" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path/><path/></svg>
+
+    <section id="renk" class="metals">
+      <h2 class="split">Dört mürekkep, sayısız iş</h2>
+      <div class="marquee" data-dir="-1">
+        <span>kutu</span><i data-form="kutu"></i><span>ambalaj</span><i data-form="canta"></i><span>etiket</span><i data-form="etiket"></i><span>katalog</span><i data-form="katalog"></i>
+      </div>
+      <div class="marquee" data-dir="1">
+        <span>selefon</span><i data-form="tabaka"></i><span>yaldız</span><i data-form="dilim"></i><span>kabartma</span><i data-form="cam"></i><span>özel kesim</span><i data-form="kutu"></i>
+      </div>
+    </section>
+
+    <section id="raf" class="shelf">
+      <div class="shelf-items" aria-hidden="true"></div>
+      <div class="shelf-copy">
+        <h2 class="split">Üst üste gelince üçüncü bir renk çıkar</h2>
+        <p class="split-p">Ofset mürekkebi ışığı geçirir. Sarının üstüne camgöbeği basınca yeşil, macenta basınca kırmızı çıkar.</p>
+      </div>
+    </section>
+
+    <section id="koleksiyon" class="works">
+      <div class="works-head">
+        <h2 class="split">Makineden çıkan sekiz iş</h2>
+        <div class="filters" role="group" aria-label="Türe göre süz">
+          <button type="button" class="on" data-f="" aria-pressed="true">Hepsi</button>
+          <button type="button" data-f="kutu" aria-pressed="false">Kutu</button>
+          <button type="button" data-f="katalog" aria-pressed="false">Katalog</button>
+          <button type="button" data-f="tanıtım" aria-pressed="false">Tanıtım</button>
+        </div>
+      </div>
+      <div class="grid"></div>
+    </section>
+
+    <section class="thread" id="iplik">
+      <p>Cilt ipliği. Üzerinden geç, tınlasın.</p>
+      <svg aria-hidden="true"><path/></svg>
+    </section>
+
+    <svg class="edge edge-bottom" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path/><path/></svg>
+  </div>
+
+  <section id="son" class="track end" style="--h:200">
+    <div class="stage">
+      <h2 class="end-title">Sıradaki kutu sizinki olsun</h2>
+      <div class="end-side">
+        <p>Adedi, ölçüyü ve malzemeyi yazın, fiyatı hızlıca çıkaralım.</p>
+        <a class="cta" data-magnetic href="mailto:info@onderofset.com?subject=Teklif%20talebi"><span class="cta-fill"></span><span class="cta-t">Teklif iste</span></a>
+        <p class="mail"><a href="tel:+902248880010">0224 888 00 10</a><br><a href="mailto:info@onderofset.com">info@onderofset.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="colophon" id="kunye">
+    <div class="colophon-in">
+      <div class="adres">
+        <span class="amblem" aria-hidden="true"></span>
+        <p>Önder Ofset<br>Gülbahçe Mh. Vardar Cd. No:147<br>16240 Osmangazi, Bursa</p>
+        <p><a href="tel:+902248880010">0224 888 00 10</a><br><a href="tel:+905323693262">0532 369 32 62</a><br><a href="mailto:info@onderofset.com">info@onderofset.com</a></p>
+        <p><a href="https://www.instagram.com/onderofset" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/onderofsetbursa" target="_blank" rel="noopener">Facebook</a><br><a href="https://www.linkedin.com/company/%C3%B6nder-ofset/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <h2>Bu sayfada kıpırdayan her şey</h2>
+      <ul class="moves"></ul>
+      <div class="foot">
+        <p>Ürün fotoğrafları Önder Ofset galerisindendir. Lif, nem ve sıcaklık değerleri yaklaşıktır.</p>
+        <button type="button" class="motion-toggle"></button>
+        <a href="#giris">Başa dön</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<section class="piece" role="dialog" aria-modal="true" aria-labelledby="piece-name" hidden>
+  <button type="button" class="piece-back" data-magnetic>İşlere dön</button>
+  <div class="piece-text">
+    <h2 id="piece-name"></h2>
+    <p class="piece-desc"></p>
+  </div>
+  <dl class="piece-spec"></dl>
+  <div class="piece-nav">
+    <button type="button" class="piece-prev" data-magnetic>Önceki</button>
+    <button type="button" class="piece-next" data-magnetic>Sonraki</button>
+  </div>
+  <p class="piece-hint">Sürükleyerek çevir</p>
+</section>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/MorphSVGPlugin.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="vendor/Flip.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/cizim.js"></script>
+<script src="js/gl.js"></script>
+<script src="js/view.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
